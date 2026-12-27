@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invoice Gen · 本地报价单/收据 HTML 生成器与台账</title>
+<style>
+body{max-width:780px;margin:48px auto;padding:0 24px;font:16px/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1f2328}
+h1{font-size:28px;margin-bottom:8px}
+h2{font-size:20px;margin-top:32px;border-bottom:1px solid #d0d7de;padding-bottom:6px}
+a{color:#0969da}
+code,pre{background:#f6f8fa;border-radius:4px}
+code{padding:2px 5px}
+pre{padding:12px 16px;overflow-x:auto;font-size:14px}
+li{margin:6px 0}
+.lead{color:#57606a;font-size:17px}
+.buy{display:inline-block;background:#0969da;color:#fff;padding:10px 20px;border-radius:6px;text-decoration:none;font-weight:600;margin:10px 0}
+.buy:hover{background:#0757ab}
+.note{background:#ddf4ff;border-left:4px solid #0969da;padding:10px 14px;margin:18px 0}
+.foot{color:#57606a;font-size:13px;margin-top:40px;border-top:1px solid #d0d7de;padding-top:14px}
+</style>
+</head>
+<body>
+<h1>Invoice Gen · 本地报价单与台账</h1>
+<p class="lead">本地生成可打印的报价单 / 收据 HTML，自动编号、算小计与税额、写本地台账，客户与金额不上传任何网站。</p>
+
+<div class="note">纯本地单文件 · 零依赖 · 零账号 · 不联网 · 不上传客户与金额</div>
+
+<ul>
+  <li>填客户、项目明细、单价数量、税率，生成可打印的 HTML 报价单 / 收据（浏览器直接打印 PDF）</li>
+  <li>自动编号、算小计 / 税额 / 合计（人民币 ¥）</li>
+  <li>每开一单写入本地台账 <code>ledger.csv</code>，一键出 CSV + Markdown + JSON 汇总（累计 / 已收 / 待收）</li>
+  <li>支持自定义抬头、联系人、备注、收款方式（Pro）</li>
+  <li>免费版累计最多 10 张单据；<strong>¥29 买断</strong>解锁无限单据 + 自定义抬头 + 批量开单</li>
+</ul>
+
+<h2>快速试用</h2>
+<pre>python invoice_gen.py init
+python invoice_gen.py make --json demo.json --out dist
+python invoice_gen.py ledger --out dist</pre>
+
+<h2>Pro 激活</h2>
+<pre>python invoice_gen.py verify --code 你的授权码
+set IG_CODE=你的授权码</pre>
+<p>付款后爱发电自动发送一码一单的 Pro 授权码，长期有效。</p>
+
+<p><a class="buy" href="https://afdian.com/a/local-ai-tools?plan_id=129ee042019611f2b1e452540083324c">¥29 买断 · 微信 / 支付宝（爱发电自动发码）</a></p>
+
+<h2>适合谁</h2>
+<ul>
+  <li>自由职业者 / 接单开发者：给客户出规范报价单与收据，不用 Word 排版</li>
+  <li>小团队 / 工作室：本地记台账，随时看累计、已收、待收</li>
+  <li>电商 / 服务商家：打印或导出 PDF 发给客户，数据不经过第三方</li>
+</ul>
+
+<h2>隐私</h2>
+<p>全部开单、算税与台账汇总都在本机完成，不调用在线接口，不上传任何客户与金额数据。</p>
+
+<p class="foot">Invoice Gen · 本地工具系列 · 26/26 实测通过 · 购买支持：爱发电（微信 / 支付宝）</p>
+</body>
+</html>
